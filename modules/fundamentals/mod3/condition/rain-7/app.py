@@ -1,7 +1,11 @@
-print("If it's not rainning just press enter")
-rain = bool(input("Is it rainning?: ").lower())
+while True:
+    rain = input("Is it rainning?: ").lower()
 
-if not rain == True and rain == "sim":
-    print("Go to school")
-else:
-    print("Do not go to school")
+    if rain == "no":
+        print("Go to school")
+        break
+    elif rain == "yes":
+        print("Do not go to school")
+        break
+    else:
+        print("\nPlease try: yes  or no\n")
