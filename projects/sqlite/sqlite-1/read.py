@@ -1,13 +1,15 @@
 import sqlite3
+import time
 
 conex = sqlite3.connect("meu-db.db")
 cursor = conex.cursor()
 
 cursor.execute("SELECT * FROM user")
 
-user = cursor.fetchall()
+users = cursor.fetchall()
 
-print("Done")
+print("Fetching...")
+time.sleep(1.50)
 
-for pessoas in user:
-	print(f"ID: {user[0]} | User {user[1]} | Email: {user[2]}")
+for user in users:
+	print(f"Id: {user[0]} | User: {user[1]} | Email: {user[2]}")
