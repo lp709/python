@@ -1,3 +1,2 @@
-nome = input("Digite o seu nome: ")
-
-print(f"Seja Bem-Vindo, {nome}")
+nome = input("Qual e o seu nome: ")
+print("Ola," + nome + " seja bem vindo")
